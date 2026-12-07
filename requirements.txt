@@ -1,0 +1,5 @@
+# Este proyecto NO necesita instalar nada: usa solo la biblioteca estándar de Python 3.9+
+# (tkinter, asyncio, socket, ssl...). Este archivo existe para que Render pueda ejecutar
+# "pip install -r requirements.txt" sin errores.
+#
+# Solo para ejecutar las pruebas automáticas (opcional):  pip install pytest

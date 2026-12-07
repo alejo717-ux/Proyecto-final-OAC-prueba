@@ -1,0 +1,10 @@
+# Blueprint opcional de Render (despliegue con un clic). El tutorial del README
+# también explica cómo hacerlo a mano desde el panel de Render.
+services:
+  - type: web
+    name: tictactoe3d-servidor
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /salud
